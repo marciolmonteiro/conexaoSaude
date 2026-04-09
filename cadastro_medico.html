@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Cadastro Médico</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/perfil.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-light">
+
+    <div class="container py-4">
+
+        <h2 class="text-center mb-4">Cadastro Médico</h2>
+
+        <form id="form" class="d-flex flex-column gap-3">
+
+            <!-- DADOS -->
+            <div class="card_form">
+                <h5><i class="fa-solid fa-droplet me-2 text-danger"></i>Dados</h5>
+                <input id="sangue" class="form-control" placeholder="Tipo sanguíneo">
+                <input id="altura" class="form-control" placeholder="Altura (1.70)">
+                <input id="peso" class="form-control" placeholder="Peso">
+            </div>
+
+            <!-- ALERGIAS -->
+            <div class="card_form">
+                <h5><i class="fa-solid fa-triangle-exclamation me-2 text-warning"></i>Alergias</h5>
+                <input id="alergiaAlimentar" class="form-control" placeholder="Alimentar">
+                <input id="alergiaMed" class="form-control" placeholder="Medicamentos">
+                <input id="alergiaOutros" class="form-control" placeholder="Animais / Outros">
+            </div>
+
+            <!-- DOENÇAS -->
+            <div class="card_form">
+                <h5><i class="fa-solid fa-heart-pulse me-2 text-danger"></i>Doenças</h5>
+                <input id="doencas" class="form-control" placeholder="Doenças pré-existentes">
+            </div>
+
+            <!-- RESTRIÇÕES -->
+            <div class="card_form">
+                <h5><i class="fa-solid fa-ban me-2"></i>Restrições</h5>
+                <input id="restricaoAlimentar" class="form-control" placeholder="Alimentar">
+                <input id="restricaoFisica" class="form-control" placeholder="Física">
+                <input id="restricaoMedica" class="form-control" placeholder="Médica">
+            </div>
+
+            <!-- INFORMAÇÕES ADICIONAIS -->
+            <div class="card_form">
+                <h5><i class="fa-solid fa-circle-info me-2 text-primary"></i>Informações adicionais</h5>
+                <input id="infoExtra" class="form-control" placeholder="Ex: marca-passo, pino...">
+            </div>
+
+            <!-- GLICEMIA -->
+            <div class="card_form">
+                <h5><i class="fa-solid fa-chart-line me-2 text-success"></i>Glicemia</h5>
+                <input id="glicemia" class="form-control" placeholder="Valor inicial">
+            </div>
+
+            <!-- PRESSÃO -->
+            <div class="card_form">
+                <h5><i class="fa-solid fa-heart me-2 text-danger"></i>Pressão</h5>
+                <input id="pressao" class="form-control" placeholder="Ex: 120/80">
+            </div>
+
+            <!-- DOCUMENTOS -->
+            <div class="card_form">
+                <h5><i class="fa-solid fa-file-medical me-2 text-secondary"></i>Documentos</h5>
+                <input id="receitas" class="form-control" placeholder="Receitas">
+                <input id="exames" class="form-control" placeholder="Exames">
+                <input id="atestados" class="form-control" placeholder="Atestados">
+            </div>
+
+            <!-- CONTATO -->
+            <div class="card_form">
+                <h5><i class="fa-solid fa-phone me-2 text-primary"></i>Contato</h5>
+                <input id="contatoNome" class="form-control" placeholder="Nome">
+                <input id="contatoTel" class="form-control" placeholder="Telefone">
+                <input id="contatoGrau" class="form-control" placeholder="Parentesco">
+            </div>
+
+            <button class="btn btn-primary">Salvar</button>
+
+        </form>
+
+    </div>
+
+    <script src="./js/perfil.js"></script>
+
+</body>
+
+</html>

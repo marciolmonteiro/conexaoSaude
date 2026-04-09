@@ -1,0 +1,31 @@
+.card_principal {
+  background: #fff;
+  border-radius: 25px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.card_bloco {
+  background: #f9fbff;
+  padding: 12px;
+  border-radius: 15px;
+  position: relative;
+}
+
+.card_bloco h6 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.btn_edit {
+  border: none;
+  background: transparent;
+  color: #337dff;
+  cursor: pointer;
+}
+
+.status {
+  font-weight: 600;
+  margin-top: 5px;
+}

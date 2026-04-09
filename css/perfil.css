@@ -1,0 +1,397 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.perfil {
+  background-image: url(../img/baner_perfil.png);
+  background-size: auto;
+  background-repeat: no-repeat;
+}
+
+.card_inf {
+  width: 100%;
+}
+
+.editar_perfil {
+  background-color: #fff;
+  font-size: 12px;
+  transition: 0, 3s;
+  display: inline-block;
+}
+
+.editar_perfil:hover {
+  background-color: #BEDCFC;
+  transform: scale(1.1);
+  font-size: 13px;
+  transition: 0, 3s;
+  border-radius: 5rem;
+
+}
+
+.perfil .foto_usuario {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #dfeafc;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.menu_perfil {
+
+  font-size: 20px;
+  background: linear-gradient(to bottom, #B4CFF8, #7FB6ED);
+}
+
+.nav-link {
+  color: #b6d2ec;
+  font-weight: 500;
+
+}
+
+.nav-link:hover {
+  color: #4983ee;
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+
+/* informacoes do usuario */
+.info-box {
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.info-box small {
+  color: #6c757d;
+  font-size: 12px;
+}
+
+.info-box p {
+  margin: 0;
+  font-weight: 600;
+}
+
+
+/* ================= TABS ESTILO APP ================= */
+
+
+/* REMOVE  NAV */
+#meuTab {
+  background: transparent;
+}
+
+/* FUNDO SÓ NO CONTEÚDO */
+.tab-content {
+  background: #b4d9f8;
+}
+
+/* REMOVE LINHA PADRÃO */
+.nav-tabs {
+  border-bottom: none;
+}
+
+/* BOTÕES (abas) */
+.nav-tabs .nav-link {
+  background: #ffffff;
+  border: none;
+  border-radius: 15px 15px 0 0;
+  padding: 12px 18px;
+  margin: 0 6px;
+  font-weight: 600;
+  color: #004A8D;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+/* HOVER */
+.nav-tabs .nav-link:hover {
+  transform: translateY(-4px);
+  background: #e3eefa;
+}
+
+/* ABA ATIVA (encaixada no conteúdo) */
+.nav-tabs .nav-link.active {
+  background: #b4d9f8;
+  box-shadow: none;
+  transform: translateY(6px);
+  z-index: 2;
+}
+
+/* CONTEÚDO */
+.tab-content {
+  padding: 25px;
+  border-radius: 20px;
+  margin-top: -0,7px;
+
+  /* encaixe perfeito */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= ANIMAÇÃO ================= */
+
+.tab-pane {
+  opacity: 0;
+  transform: translateY(15px) scale(0.98);
+  transition: all 0.35s ease;
+}
+
+.tab-pane.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  
+}
+
+
+
+.info-box {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 15px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.info-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.calendario-box {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+/* GRID CALENDÁRIO */
+.grid-calendario {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+
+.grid-calendario span {
+  position: relative;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.grid-calendario span:hover {
+  background: #e3f2fd;
+}
+
+/* DIA ATUAL */
+.grid-calendario .ativo {
+  background: #4A90E2;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* DIAS COM EVENTO */
+.grid-calendario .tem-evento::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  background: #4CAF50;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* DIAS FORA DO MÊS */
+.grid-calendario .desativado {
+  opacity: 0.3;
+}
+
+/* EVENTOS */
+.evento {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border-radius: 15px;
+  margin-bottom: 12px;
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* TIPOS */
+.consulta {
+  border-left: 5px solid #4CAF50;
+}
+
+.coleta {
+  border-left: 5px solid #2196F3;
+}
+
+.receita {
+  border-left: 5px solid #826304;
+}
+
+/* BOTÃO */
+.btn-primary {
+  background: #4A90E2;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #357ABD;
+}
+
+.dias-semana {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.dias-semana span {
+  font-size: 12px;
+  color: #555;
+}
+
+
+/* ================= CARDS DE DOCUMENTOS ================= */
+
+.card-documento {
+  min-height: 135px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card-documento:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-documento i {
+  font-size: 2rem;
+}
+
+.card-documento p {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #222;
+}
+
+.img-cartao-cns {
+  width: 90px;
+  height: 60px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+/* ================= VACINAÇÃO ================= */
+
+.card-vacina-upload {
+  padding: 25px;
+  border: 2px dashed #b7dfc5;
+  background: #f8fff9;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.card-vacina-upload:hover {
+  border-color: #198754;
+  background: #f3fff5;
+}
+
+.preview-carteirinha {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.preview-carteirinha img {
+  width: 100%;
+  max-width: 380px;
+  max-height: 260px;
+  object-fit: contain;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.card-status-vacina {
+  min-height: 180px;
+  padding: 20px;
+  border-radius: 18px;
+}
+
+.card-status-vacina h6 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.card-status-vacina p {
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+.vacina-em-dia {
+  border-left: 5px solid #198754;
+}
+
+.vacina-atrasada {
+  border-left: 5px solid #dc3545;
+}
+
+.vacina-proxima {
+  border-left: 5px solid #ffc107;
+}
+
+
+
+
+/* ================= RESPONSIVO ================= */
+
+@media (max-width: 768px) {
+
+  /* tabs com scroll horizontal */
+  #meuTab {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: start !important;
+    padding-bottom: 5px;
+  }
+
+  #meuTab::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* botões menores */
+  .nav-tabs .nav-link {
+    padding: 8px 12px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  /* conteúdo mais compacto */
+  .tab-content {
+    padding: 15px;
+    border-radius: 15px;
+  }
+}
